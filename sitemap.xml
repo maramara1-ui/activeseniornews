@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://activeseniornews.co.kr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://activeseniornews.co.kr/images/senior-1.jpg</image:loc>
+      <image:title>노인 여성 3명 중 2명 단백질 부족…근감소증 경고</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://activeseniornews.co.kr/images/senior-2.jpg</image:loc>
+      <image:title>우유 한 컵이 골절을 막는다…‘어르신 우유 지원’ 제도화 목소리</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://activeseniornews.co.kr/images/senior-3.jpg</image:loc>
+      <image:title>겨울철 낙상이 무섭다…근력운동·비타민D가 답</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://activeseniornews.co.kr/images/senior-4.jpg</image:loc>
+      <image:title>동네 보건소가 노후 건강 챙긴다…안양시 영양관리 ‘장관 표창’</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://activeseniornews.co.kr/images/senior-5.jpg</image:loc>
+      <image:title>65세 이상 20%가 근감소증…질병코드 생긴 뒤 달라진 것</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://activeseniornews.co.kr/images/senior-6.jpg</image:loc>
+      <image:title>초고령사회, ‘먹는 힘’이 곧 자립…씹고 삼키는 능력 지켜야</image:title>
+    </image:image>
+  </url>
+</urlset>

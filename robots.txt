@@ -9,4 +9,4 @@ Allow: /
 
 Sitemap: https://activeseniornews.co.kr/sitemap.xml
 
-#DaumWebMasterTool:5ed563b1b19b63d3ae335c875ee1d526dd981e1d9c4d8585a132d5cadbaba00c
+#DaumWebMasterTool:5ed563b1b19b63d3ae335c875ee1d526dd981e1d9c4d8585a132d5cadbaba00c:uEwY9d4V/BGPkzpGIDivrQ==

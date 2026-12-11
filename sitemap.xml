@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://activeseniornews.co.kr/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://activeseniornews.co.kr/images/senior-9.jpg</image:loc>
+      <image:title>독감 입원환자 7년 만에 최다…65세 이상이 68%</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://activeseniornews.co.kr/images/senior-8.jpg</image:loc>
       <image:title>기초연금 3구간 차등…내년 4월부터 38만·35만9,000·35만원</image:title>

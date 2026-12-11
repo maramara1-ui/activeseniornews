@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://activeseniornews.co.kr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://activeseniornews.co.kr/images/senior-8.jpg</image:loc>
+      <image:title>기초연금 3구간 차등…내년 4월부터 38만·35만9,000·35만원</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://activeseniornews.co.kr/images/senior-7.jpg</image:loc>
       <image:title>떡국떡·팥죽의 자리…국산 쌀 가공식품, 어떻게 고를까</image:title>

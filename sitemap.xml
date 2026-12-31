@@ -56,6 +56,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://activeseniornews.co.kr/articles/senior-65.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://activeseniornews.co.kr/images/senior-65.jpg</image:loc>
+      <image:title>중장년 재취업 지원 확대…500인 이상 기업도 퇴직예정자 서비스 의무</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://activeseniornews.co.kr/articles/senior-64.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
